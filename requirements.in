@@ -1,0 +1,35 @@
+# High-level dependencies
+
+# FastAPI and web server
+fastapi
+uvicorn[standard]
+
+# Database and ORM
+sqlalchemy
+alembic
+PyMySQL
+
+# Authentication and security
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+
+# Environment and configuration
+python-dotenv
+
+# Form handling
+python-multipart
+
+# Email validation
+email-validator
+
+# LangChain and AI agent dependencies
+langchain
+langchain-openai
+langchain-core
+langchain-community
+openai
+
+# Testing dependencies
+pytest
+pytest-cov

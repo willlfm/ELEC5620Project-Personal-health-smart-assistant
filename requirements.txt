@@ -1,0 +1,89 @@
+# Core FastAPI and web server dependencies
+fastapi==0.111.0
+uvicorn==0.30.1
+starlette==0.37.2
+pydantic==2.7.4
+pydantic-core==2.18.4
+
+# FastAPI CLI and development tools
+fastapi-cli==0.0.13
+rich==13.7.1
+rich-toolkit==0.15.0
+typer>=0.15.1
+
+# HTTP and networking
+httpx==0.27.0
+httpcore==1.0.5
+httptools==0.6.1
+websockets==12.0
+h11==0.14.0
+
+# Async and concurrency
+anyio==4.4.0
+sniffio==1.3.1
+
+# Template and formatting
+jinja2==3.1.4
+markupsafe==2.1.5
+markdown-it-py==3.0.0
+mdurl==0.1.2
+pygments==2.18.0
+
+# Data serialization
+orjson==3.10.6
+ujson==5.10.0
+pyyaml==6.0.1
+
+# Utilities
+click==8.1.7
+shellingham==1.5.4
+watchfiles==0.22.0
+typing-extensions==4.12.2
+annotated-types==0.7.0
+
+# Security and certificates
+certifi==2024.7.4
+idna==3.7
+dnspython==2.8.0
+
+# Database dependencies
+sqlalchemy==2.0.23
+alembic==1.13.0
+
+# Authentication and security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt>=4.0.0
+
+# HTTP and form handling
+python-multipart==0.0.9
+
+# Environment variables
+python-dotenv==1.1.1
+
+# Email validation
+email-validator==2.3.0
+
+# Database drivers
+PyMySQL==1.1.0
+
+# Additional crypto dependencies
+ecdsa>=0.18.0
+rsa>=4.9.0
+cryptography>=40.0.0
+
+# LangChain and AI dependencies
+langchain>=0.1.0
+langchain-openai>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.1.0
+openai>=1.0.0
+
+# Additional LangChain dependencies that might be needed
+langchain-experimental>=0.0.50
+tiktoken>=0.5.0
+# Testing dependencies
+pytest==8.3.2
+pytest-asyncio==0.23.8
+pytest-cov==5.0.0
+httpx==0.27.0
